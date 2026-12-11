@@ -179,7 +179,7 @@ tbody tr:nth-child(even) {
     }
 }
 
-/* NUEVO: Estilos del formulario */
+/* Estilos del formulario */
 form {
     background-color: var(--card-bg);
     padding: 2rem;
@@ -262,4 +262,15 @@ button[type="reset"] {
 button[type="reset"]:hover {
     background-color: #c0392b;
     transform: translateY(-2px);
+}
+
+/* NUEVO: Estilos del pie de página (footer) */
+footer {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: var(--card-bg);
+    border-top: 2px solid var(--border-color);
+    margin-top: 3rem;
+    color: var(--text-color);
+    font-size: 0.9rem;
 }
