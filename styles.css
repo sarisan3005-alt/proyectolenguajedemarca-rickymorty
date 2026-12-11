@@ -50,3 +50,29 @@ header p {
     font-size: 1.1rem;
     color: var(--text-color);
 }
+
+/* Estilos del menú de navegación */
+nav {
+    background-color: var(--card-bg);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1rem;
+}
+
+nav ul {
+    list-style: none; /* Quita los puntos de la lista */
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none; /* Quita el subrayado */
+    color: var(--text-color);
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary-color); /* Se pone verde al pasar el ratón */
+}
