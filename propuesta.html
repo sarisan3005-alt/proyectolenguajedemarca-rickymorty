@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Propuesta - Multiverso Rick and Morty</title>
+</head>
+<body>
+
+    <header>
+        <h1>Propuesta de nuevo personaje</h1>
+        <p>Rellena este formulario para sugerir un nuevo personaje a la API.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo completo</a></li>
+            <li><a href="comparativa.html">Comparativa</a></li>
+            <li><a href="sobre-los-datos.html">Sobre los datos</a></li>
+            <li><a href="propuesta.html">Propuesta</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Formulario de propuesta</h2>
+            <p>Los campos marcados con un asterisco (*) son obligatorios.</p>
+
+            <form action="#" method="post">
+                
+                <!-- Campo 1 y 2 -->
+                <fieldset>
+                    <legend>Datos básicos del personaje</legend>
+                    
+                    <p>
+                        <label for="nombre">Nombre del personaje *</label><br>
+                        <input type="text" id="nombre" name="nombre" required placeholder="Ej: Rick Sanchez">
+                    </p>
+
+                    <p>
+                        <label for="especie">Especie *</label><br>
+                        <input type="text" id="especie" name="especie" required placeholder="Ej: Humano, Alien...">
+                    </p>
+                </fieldset>
+
+                <!-- Campos 3, 4 y 5 -->
+                <fieldset>
+                    <legend>Características</legend>
+
+                    <p>
+                        <label for="origen">Dimensión de origen</label><br>
+                        <input type="text" id="origen" name="origen" placeholder="Ej: Earth (C-137)">
+                    </p>
+
+                    <p>
+                        <label for="genero">Género</label><br>
+                        <select id="genero" name="genero">
+                            <option value="">-- Selecciona una opción --</option>
+                            <option value="masculino">Masculino</option>
+                            <option value="femenino">Femenino</option>
+                            <option value="desconocido">Desconocido</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label>Estado en la serie:</label><br>
+                        <input type="radio" id="vivo" name="estado" value="vivo" checked>
+                        <label for="vivo">Vivo</label>
+                        
+                        <input type="radio" id="muerto" name="estado" value="muerto">
+                        <label for="muerto">Muerto</label>
+                        
+                        <input type="radio" id="desconocido" name="estado" value="desconocido">
+                        <label for="desconocido">Desconocido</label>
+                    </p>
+                </fieldset>
+
+                <!-- Campos 6 y 7 -->
+                <fieldset>
+                    <legend>Habilidades especiales</legend>
+                    
+                    <p>
+                        <input type="checkbox" id="inteligencia" name="habilidades" value="inteligencia">
+                        <label for="inteligencia">Inteligencia sobrehumana</label><br>
+
+                        <input type="checkbox" id="combate" name="habilidades" value="combate">
+                        <label for="combate">Combate cuerpo a cuerpo</label><br>
+
+                        <input type="checkbox" id="viaje" name="habilidades" value="viaje">
+                        <label for="viaje">Viaje interdimensional</label>
+                    </p>
+                </fieldset>
+
+                <!-- Campos 8, 9 y 10 -->
+                <fieldset>
+                    <legend>Información extra</legend>
+
+                    <p>
+                        <label for="descripcion">Descripción o historia del personaje *</label><br>
+                        <textarea id="descripcion" name="descripcion" rows="4" cols="40" required placeholder="Escribe aquí la historia..."></textarea>
+                    </p>
+
+                    <p>
+                        <label for="email">Tu correo electrónico (para contactarte) *</label><br>
+                        <input type="email" id="email" name="email" required placeholder="correo@ejemplo.com">
+                    </p>
+
+                    <p>
+                        <label for="fecha">Fecha de la propuesta</label><br>
+                        <input type="date" id="fecha" name="fecha">
+                    </p>
+                </fieldset>
+
+                <!-- Botones -->
+                <p>
+                    <button type="submit">Enviar propuesta</button>
+                    <button type="reset">Borrar formulario</button>
+                </p>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto de Lenguajes de Marcas - Fase 1 (Sin CSS)</p>
+    </footer>
+
+</body>
+</html>
