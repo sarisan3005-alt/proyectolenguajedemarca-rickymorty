@@ -59,7 +59,7 @@ nav {
 }
 
 nav ul {
-    list-style: none; /* Quita los puntos de la lista */
+    list-style: none;
     display: flex;
     justify-content: center;
     gap: 2rem;
@@ -67,12 +67,56 @@ nav ul {
 }
 
 nav a {
-    text-decoration: none; /* Quita el subrayado */
+    text-decoration: none;
     color: var(--text-color);
     font-weight: bold;
     transition: color 0.3s;
 }
 
 nav a:hover {
-    color: var(--primary-color); /* Se pone verde al pasar el ratón */
+    color: var(--primary-color);
+}
+
+/* Contenedor principal */
+main {
+    max-width: 1000px; /* Evita que la web sea infinita en pantallas grandes */
+    margin: 0 auto; /* Centra el contenido */
+    padding: 2rem 1rem;
+}
+
+/* Títulos de las secciones */
+section h2 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+    font-size: 2rem;
+}
+
+section > p {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--text-color);
+}
+
+/* Estilos de las tarjetas (Artículos) */
+article {
+    background-color: var(--card-bg);
+    border: 2px solid var(--border-color);
+    border-radius: 10px;
+    padding: 1.5rem;
+    margin-bottom: 2rem; /* Separación entre personajes */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+article h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+}
+
+article img {
+    max-width: 100%; /* Para que las imágenes no se salgan de la tarjeta */
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    display: block;
 }
