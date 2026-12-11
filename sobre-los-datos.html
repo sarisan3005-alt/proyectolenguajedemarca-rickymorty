@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre los datos - Multiverso Rick and Morty</title>
+</head>
+<body>
+
+    <header>
+        <h1>Sobre los datos</h1>
+        <p>Información sobre el origen de los datos y el significado de cada campo.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="catalogo.html">Catálogo completo</a></li>
+            <li><a href="comparativa.html">Comparativa</a></li>
+            <li><a href="sobre-los-datos.html">Sobre los datos</a></li>
+            <li><a href="propuesta.html">Propuesta</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Origen de los datos</h2>
+            <p>Los datos que se muestran en este sitio web han sido extraídos de la <strong>API pública de Rick and Morty</strong>.</p>
+            <p>Una API (Interfaz de Programación de Aplicaciones) es un servicio que nos permite obtener datos en formato JSON. En este caso, hemos guardado la respuesta de la API en un archivo local dentro de la carpeta <code>datos</code>.</p>
+            <p>Puedes consultar la documentación oficial en el siguiente enlace: <a href="https://rickandmortyapi.com/documentation" target="_blank">Documentación de la API</a>.</p>
+        </section>
+
+        <section>
+            <h2>Tabla de campos (JSON)</h2>
+            <p>A continuación se detalla qué significa cada campo que hemos utilizado al crear las fichas y el catálogo:</p>
+            
+            <table>
+                <thead>
+                    <tr>
+                        <th>Campo (JSON)</th>
+                        <th>Tipo de dato</th>
+                        <th>Significado para el lector</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>id</td>
+                        <td>Número</td>
+                        <td>Identificador único del personaje en la base de datos.</td>
+                    </tr>
+                    <tr>
+                        <td>name</td>
+                        <td>Texto (String)</td>
+                        <td>El nombre completo del personaje.</td>
+                    </tr>
+                    <tr>
+                        <td>status</td>
+                        <td>Texto (String)</td>
+                        <td>Indica si el personaje está Vivo, Muerto o es Desconocido.</td>
+                    </tr>
+                    <tr>
+                        <td>species</td>
+                        <td>Texto (String)</td>
+                        <td>La raza o especie a la que pertenece (ej. Humano, Alien).</td>
+                    </tr>
+                    <tr>
+                        <td>gender</td>
+                        <td>Texto (String)</td>
+                        <td>El género del personaje (Masculino, Femenino, Desconocido).</td>
+                    </tr>
+                    <tr>
+                        <td>origin.name</td>
+                        <td>Texto (String)</td>
+                        <td>El lugar de nacimiento o dimensión de origen del personaje.</td>
+                    </tr>
+                    <tr>
+                        <td>image</td>
+                        <td>URL (String)</td>
+                        <td>Dirección web de la imagen en formato JPG del personaje.</td>
+                    </tr>
+                    <tr>
+                        <td>episode</td>
+                        <td>Array (Lista)</td>
+                        <td>Lista con las URL de los episodios en los que aparece el personaje.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto de Lenguajes de Marcas - Fase 1 (Sin CSS)</p>
+    </footer>
+
+</body>
+</html>
