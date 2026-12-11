@@ -264,7 +264,7 @@ button[type="reset"]:hover {
     transform: translateY(-2px);
 }
 
-/* NUEVO: Estilos del pie de página (footer) */
+/* Estilos del pie de página (footer) */
 footer {
     text-align: center;
     padding: 2rem 1rem;
@@ -273,4 +273,33 @@ footer {
     margin-top: 3rem;
     color: var(--text-color);
     font-size: 0.9rem;
+}
+
+/* NUEVO: DISEÑO RESPONSIVE (Móviles y Tablets) */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+
+    nav ul {
+        flex-direction: column; /* Menú en vertical */
+        align-items: center;
+        gap: 1rem;
+    }
+
+    section h2 {
+        font-size: 1.5rem;
+    }
+
+    table {
+        font-size: 0.85rem; /* Letra más pequeña en tablas */
+    }
+
+    th, td {
+        padding: 0.5rem; /* Menos espacio en las celdas */
+    }
+
+    form {
+        padding: 1rem;
+    }
 }
