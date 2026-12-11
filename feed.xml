@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+        <title>Catálogo de Rick and Morty</title>
+        <link>https://tu-usuario.github.io/tu-repositorio/index.html</link>
+        <description>Últimos personajes añadidos al catálogo del multiverso.</description>
+        <language>es-es</language>
+        
+        <item>
+            <title>Rick Sanchez</title>
+            <link>https://tu-usuario.github.io/tu-repositorio/fichas/rick.html</link>
+            <description>Personaje vivo, de especie humana, género masculino. Origen: Earth (C-137).</description>
+        </item>
+        
+        <item>
+            <title>Morty Smith</title>
+            <link>https://tu-usuario.github.io/tu-repositorio/fichas/morty.html</link>
+            <description>Personaje vivo, de especie humana, género masculino. Origen: Earth (C-137).</description>
+        </item>
+
+        <item>
+            <title>Summer Smith</title>
+            <link>https://tu-usuario.github.io/tu-repositorio/fichas/summer.html</link>
+            <description>Personaje vivo, de especie humana, género femenino. Origen: Earth (C-137).</description>
+        </item>
+    </channel>
+</rss>
