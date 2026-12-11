@@ -112,7 +112,6 @@ article h3 {
     font-size: 1.5rem;
 }
 
-/* NUEVO: Enlaces dentro de las tarjetas (catálogo) */
 article h3 a {
     color: var(--primary-color);
     text-decoration: none;
@@ -120,7 +119,7 @@ article h3 a {
 }
 
 article h3 a:hover {
-    color: #6fa62e; /* Un verde más oscuro al pasar el ratón */
+    color: #6fa62e;
     text-decoration: underline;
 }
 
@@ -130,4 +129,20 @@ article img {
     border-radius: 8px;
     margin-bottom: 1rem;
     display: block;
+}
+
+/* NUEVO: Listas de datos dentro de las tarjetas */
+article ul {
+    list-style: none; /* Quitamos los puntos */
+    margin-bottom: 1rem;
+    padding-left: 0;
+}
+
+article ul li {
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+article ul li strong {
+    color: var(--primary-color);
 }
